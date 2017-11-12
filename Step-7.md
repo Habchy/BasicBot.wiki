@@ -12,7 +12,7 @@ To invite your bot copy the link that is your console and paste it in your brows
 Now that **BasicBot** is on your server or whatever you named it when making your bot token. You can test it out by using the command I have pre-made.
 ![Example](https://i.imgur.com/FsEIndD.gif)
 
-### Please continue to [The End]() if everything is done correctly in this step.
+### Please continue to [The End](https://github.com/Habchy/BasicBot/wiki/The-End) if everything is done correctly in this step.
 
 ***
 
