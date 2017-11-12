@@ -16,4 +16,4 @@ There we can chat in the channel **#supportchat** and get it resolved.
 
 ***
 
-❓ If you are stuck on **Step 6** please join the [support server](discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
+❓ If you are stuck on **Step 6** please join the [support server](https://discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
