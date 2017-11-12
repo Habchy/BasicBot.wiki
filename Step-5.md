@@ -25,7 +25,7 @@ For the rest of the tutorial I will be using **Notepad++** as my editor.
 
 **If you cannot see what is going on in the gif please click [here](https://i.imgur.com/ptpxxsi.gif) for a better resolution.**
 
-### Please continue to [Step 6]() if everything is done correctly in this step.
+### Please continue to [Step 6](https://github.com/Habchy/BasicBot/wiki/Step-6) if everything is done correctly in this step.
 
 ***
 
