@@ -8,7 +8,7 @@ It is very important that you get a bot token and have it ready because your bot
 
 ![Token](https://i.imgur.com/bNtn5so.gif)
 
-### Please continue to [Step 4]() if everything is done correctly in this step.
+### Please continue to [Step 4](https://github.com/Habchy/BasicBot/wiki/Step-4) if everything is done correctly in this step.
 
 ***
 
