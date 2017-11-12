@@ -12,7 +12,7 @@ Also make sure there is a tag that says **Latest Release** if you want the lates
 
 ![Downloads Page](https://i.imgur.com/qlTMpY2.png)
 
-### Please continue to [Step 5]() if everything is done correctly in this step.
+### Please continue to [Step 5](https://github.com/Habchy/BasicBot/wiki/Step-5) if everything is done correctly in this step.
 
 ***
 
