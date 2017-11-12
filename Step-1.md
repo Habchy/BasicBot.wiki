@@ -14,11 +14,15 @@ Now click **Install Now** and do not worry about **Custom Installation** unless 
 
 Once it has finished, you can check if it has successfully installed by typing this in your command prompt:
 
-```py --version```
+```
+py --version
+```
 
 You should get this output.
 
-```Python 3.6.3```
+```
+Python 3.6.3
+```
 
 ![The command prompt should look like this.](https://i.imgur.com/buk44BX.png)
 
