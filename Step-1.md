@@ -27,4 +27,8 @@ If you do not get that output from the command prompt, these could be some possi
 * You don't have administrator access.
 * You did not install Python to PATH
 
+### Please continue to [Step 2]() if everything is done correctly in this step.
+
+***
+
 ❓ If you are stuck on **Step 1** please join the [support server](discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
