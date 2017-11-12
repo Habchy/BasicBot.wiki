@@ -25,7 +25,7 @@ operable program or batch file.
 ```
 Just replace **python3** with **python**.
 
-### Please continue to [Step 3]() if everything is done correctly in this step.
+### Please continue to [Step 3](https://github.com/Habchy/BasicBot/wiki/Step-3) if everything is done correctly in this step.
 
 ***
 
