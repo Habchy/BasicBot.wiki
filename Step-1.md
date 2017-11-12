@@ -31,7 +31,7 @@ If you do not get that output from the command prompt, these could be some possi
 * You don't have administrator access.
 * You did not install Python to PATH
 
-### Please continue to [Step 2]() if everything is done correctly in this step.
+### Please continue to [Step 2](https://github.com/Habchy/BasicBot/wiki/Step-2) if everything is done correctly in this step.
 
 ***
 
