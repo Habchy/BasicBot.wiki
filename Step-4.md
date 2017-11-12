@@ -1,4 +1,4 @@
-# #4 Downloading BasicBot
+# #4 - Downloading BasicBot
 
 It is very simple to download **BasicBot**.
 
