@@ -29,4 +29,4 @@ For the rest of the tutorial I will be using **Notepad++** as my editor.
 
 ***
 
-❓ If you are stuck on **Step 5** please join the [support server](discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
+❓ If you are stuck on **Step 5** please join the [support server](https://discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
