@@ -12,7 +12,7 @@ If that does not happen and you start getting errors please take screenshots and
 
 There we can chat in the channel **#supportchat** and get it resolved.
 
-### Please continue to [Step 7]() if everything is done correctly in this step.
+### Please continue to [Step 7](https://github.com/Habchy/BasicBot/wiki/Step-7) if everything is done correctly in this step.
 
 ***
 
