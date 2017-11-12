@@ -8,7 +8,7 @@ Once you have gotten the installer please check **Add Python 3.6 to PATH** as sh
 
 ![Be sure to check Add Python 3.6 to PATH](https://i.imgur.com/O2tOb5g.png)
 
-Now click **Install Now** and do not worry about **Custom Installation** unless you know what you are doing:
+Now click **Install Now** and do not worry about **Custom Installation** unless you know what you are doing.
 
 ![Click install now.](https://i.imgur.com/wEJLira.png)
 
@@ -18,7 +18,7 @@ Once it has finished, you can check if it has successfully installed by typing t
 py --version
 ```
 
-You should get this output.
+You should get this output:
 
 ```
 Python 3.6.3
