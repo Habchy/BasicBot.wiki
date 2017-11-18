@@ -2,7 +2,7 @@
 
 In order to do anything you must first have Python installed.
 
-Please download **Python 3.6.3** by visiting [here](https://www.python.org/downloads/).
+Please download **Python 3.6.3** by visiting [here](https://www.python.org/ftp/python/3.6.3/python-3.6.3.exe).
 
 Once you have gotten the installer please check **Add Python 3.6 to PATH** as show below.
 
