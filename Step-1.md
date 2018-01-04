@@ -6,6 +6,8 @@ Please download **Python 3.6.3** by visiting [here](https://www.python.org/ftp/p
 
 Once you have gotten the installer please check **Add Python 3.6 to PATH** as show below.
 
+**Remember to install your Python to PATH! You have no many times people have come for support and the issue is just that their python is not installed to PATH. It is starting to bug me and my support team, so please read the tutorial carefully!**
+
 ![Be sure to check Add Python 3.6 to PATH](https://i.imgur.com/O2tOb5g.png)
 
 Now click **Install Now** and do not worry about **Custom Installation** unless you know what you are doing.
