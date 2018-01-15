@@ -19,7 +19,7 @@ I encourage you to join the DiscordAPI server and hangout in the **#python_disco
 
 If you need help please join my Discord server: [Habchy's Lounge](https://discord.gg/FNNNgqb)
 
-You can leave me a message in the **#supportchat** channel.
+You can leave me or my support team a message in the **#supportchat-py** channel.
 
 Do not leave a **Github Issue** here, I do not look at those.
 
