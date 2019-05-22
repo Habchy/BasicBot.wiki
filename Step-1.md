@@ -37,4 +37,4 @@ If you do not get that output from the command prompt, these could be some possi
 
 ***
 
-❓ If you are stuck on **Step 1** please join the [support server](https://discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
+❓ If you are stuck on **Step 1** please join the [support server](https://discord.gg/j5SRg4d) and ask in the **#python** channel for help.
