@@ -16,4 +16,4 @@ Also make sure there is a tag that says **Latest Release** if you want the lates
 
 ***
 
-❓ If you are stuck on **Step 4** please join the [support server](https://discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
+❓ If you are stuck on **Step 4** please join the [support server](https://discord.gg/j5SRg4d) and ask in the **#python** channel for help.
