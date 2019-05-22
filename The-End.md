@@ -17,9 +17,9 @@ I encourage you to join the DiscordAPI server and hangout in the **#python_disco
 
 ## Support
 
-If you need help please join my Discord server: [Habchy's Lounge](https://discord.gg/FNNNgqb)
+If you need help please join my Discord server: [Click here](https://discord.gg/j5SRg4d)
 
-You can leave me or my support team a message in the **#supportchat-py** channel.
+You can ask for help in the **#python** channel. Under the support category!
 
 Do not leave a **Github Issue** here, I do not look at those.
 
