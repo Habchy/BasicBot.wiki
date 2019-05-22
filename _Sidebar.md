@@ -1,2 +1,2 @@
-Join our [support server](https://discord.gg/FNNNgqb).
-![Support](https://discordapp.com/api/guilds/165619758820098050/widget.png)
+Join our [support server](https://discord.gg/j5SRg4d).
+![Support](https://discordapp.com/api/guilds/374071874222686211/widget.png)
