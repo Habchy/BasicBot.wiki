@@ -16,4 +16,4 @@ Now that **BasicBot** is on your server or whatever you named it when making you
 
 ***
 
-❓ If you are stuck on **Step 7** please join the [support server](https://discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
+❓ If you are stuck on **Step 7** please join the [support server](https://discord.gg/j5SRg4d) and ask in the **#python** channel for help.
