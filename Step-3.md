@@ -12,4 +12,4 @@ It is very important that you get a bot token and have it ready because your bot
 
 ***
 
-❓ If you are stuck on **Step 3** please join the [support server](https://discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
+❓ If you are stuck on **Step 3** please join the [support server](https://discord.gg/j5SRg4d) and ask in the **#python** channel for help.
