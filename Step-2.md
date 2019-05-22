@@ -29,4 +29,4 @@ Just replace **python3** with **python**.
 
 ***
 
-❓ If you are stuck on **Step 2** please join the [support server](https://discord.gg/FNNNgqb) and ask **Habchy#1665** for help.
+❓ If you are stuck on **Step 2** please join the [support server](https://discord.gg/j5SRg4d) and ask in the **#python** channel for help.
