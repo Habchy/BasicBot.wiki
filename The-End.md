@@ -18,6 +18,7 @@ I encourage you to join the DiscordAPI server and hangout in the **#python_disco
 ## Support
 
 If you need help please join my Discord server: [Click here](https://discord.gg/j5SRg4d)
+![Support](https://discordapp.com/api/guilds/374071874222686211/widget.png)
 
 You can ask for help in the **#python** channel. Under the support category!
 
